@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "960625984667",
+    "project_id": "sentz-be637",
+    "storage_bucket": "sentz-be637.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960625984667:android:7dd34104841a535366b23e",
+        "android_client_info": {
+          "package_name": "com.example.sentz__"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "960625984667-ooem1audnad8tqnp55f0jpriv1ckoeas.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sentz__",
+            "certificate_hash": "ae21e86550c263dffb7bf980be0c9b316743c07a"
+          }
+        },
+        {
+          "client_id": "960625984667-qve9ffedmnhbi5678le6t5dc1drtu4ph.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoe2fFH8bhfvGnAb1TGWpHIZKDjurUfBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "960625984667-qve9ffedmnhbi5678le6t5dc1drtu4ph.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "960625984667-ejj13ii7puccmr4oeh0c0c6bh3qc2th8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.sentz"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
